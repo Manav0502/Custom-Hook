@@ -6,13 +6,20 @@ import './App.css'
 import Card from './Card'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
       <h1 className='title'>Photos</h1>
       <div className="card-container">
-        <Card/>
+        <Card color="red"/>
+        <Card color="blue"/>
+        <Card color="green"/>
+        <Card color="yellow"/>
+        <Card color="orange"/>
+        <Card color="purple"/>
+        <Card color="pink"/>
+        <Card color="brown"/>
+        <Card color="gray"/>
       </div>
     </>
   )
