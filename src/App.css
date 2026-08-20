@@ -1,0 +1,20 @@
+
+
+.title{
+  background-color: black;
+  color: white;
+  height: 100px;
+  width: 100%;
+  border: 1px solid white;
+  display: flex;
+  position: fixed;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
